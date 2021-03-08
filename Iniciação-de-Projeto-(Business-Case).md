@@ -15,7 +15,7 @@ Calculando a redução de custos mensal média no período de R$725,00 no final 
 Para o cálculo da despesa, consideramos um valor de R$1500 reais relativos à infraestrutura da aplicação (contratação de serviços de hospedagem e cloud). A mão de obra, para fins de corte de custos, será da própria universidade, através de uma parceria com os cursos da área de TI, sendo disponibilizadas quatro bolsas de iniciação científica para desenvolvedores no valor de R$500,00, totalizando R$2000,00 de mão de obra. No total estimamos R$3500,00 de custos com despesas nos primeiros 7 meses de construção e suporte inicial da aplicação. Depois desse prazo, estimamos somente o custo com infraestrutura. 
 
 ## Tabela Financeira
-*Mês|Receita|VF Receita|Despesa|VF Despesa*
+Mês|Receita|VF Receita|Despesa|VF Despesa
 :-----:|:-----:|:-----:|:-----:|:-----:
 0|R$0.00|R$0.00|R$3,500.00|R$3,500.00
 1|R$0.00|R$0.00|R$3,500.00|R$3,570.00
