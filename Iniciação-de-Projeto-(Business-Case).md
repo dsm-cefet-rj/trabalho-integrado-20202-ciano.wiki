@@ -8,12 +8,13 @@ O contexto onde o sistema está envolvido é o de instituições universitárias
 # Valor Presente Líquido
 ## Receita
 A receita do projeto é proveniente da redução de custos da biblioteca principalmente com perdas no acervo e com a economia de papel nos processos principais (empréstimos de livros, emissão de comprovantes, etc.). Nos primeiros quatro meses não prospectamos redução, por se tratar do desenvolvimento do projeto. A partir do 4 mês, planejamos um crescimento progressivo na redução dos custos.
-Calculando a redução de custos mensal média no período de R$725,00 no final dos 24 meses, o projeto teria payback em cerca de mais 50 meses. 
+Calculando a redução de custos mensal média no período de R$725,00 no final dos 24 meses, o projeto teria payback em cerca de mais 80 meses.
+Lembrando que se trata de um projeto estrutural da biblioteca, sem pretensão comercial. 
 ## Despesa
-Para o cálculo da despesa, consideramos um valor de R$1500 reais relativos à infraestrutura da aplicação (contratação de serviços de hospedagem e cloud). A mão de obra, para fins de corte de custos, será da própria universidade, através de uma parceria com os cursos da área de TI, sendo disponibilizadas quatro bolsas de iniciação científica para desenvolvedores no valor de R$500,00, totalizando R$2000,00 de mão de obra. No total estimamos R$3500,00 de custos com despesas nos primeiros 7 meses de construção e suporte inicial da aplicação. Depois desse prazo, estimamos somente o custo com infraestrutura. 
+Para o cálculo da despesa, consideramos um valor de R$1500 reais relativos à infraestrutura da aplicação (contratação de serviços de hospedagem e cloud). A mão de obra, para fins de corte de custos, será da própria universidade, através de uma parceria com os cursos da área de TI, sendo disponibilizadas quatro bolsas de iniciação científica para desenvolvedores no valor de R$500,00, totalizando R$2000,00 de mão de obra. No total estimamos R$3500,00 de custos com despesas nos primeiros 7 meses de construção e suporte inicial da aplicação. Depois desse prazo, estimamos somente o custo com infraestrutura e a contratação de um dos bolsistas com o salário de R$1000,00 para dar suporte meio-período à aplicação. 
 
 ## Tabela Financeira
-Mês|Receita|VF Receita|Despesa|VF Despesa
+**Mês**|**Receita**|**VF Receita**|**Despesa**|**VF Despesa**
 :-----:|:-----:|:-----:|:-----:|:-----:
 0|R$0.00|R$0.00|R$3,500.00|R$3,500.00
 1|R$0.00|R$0.00|R$3,500.00|R$3,570.00
@@ -22,28 +23,28 @@ Mês|Receita|VF Receita|Despesa|VF Despesa
 4|R$300.00|R$324.73|R$3,500.00|R$3,788.51
 5|R$360.00|R$397.47|R$3,500.00|R$3,864.28
 6|R$420.00|R$472.99|R$3,500.00|R$3,941.57
-7|R$480.00|R$551.37|R$1,500.00|R$1,723.03
-8|R$540.00|R$632.70|R$1,500.00|R$1,757.49
-9|R$600.00|R$717.06|R$1,500.00|R$1,792.64
-10|R$660.00|R$804.54|R$1,500.00|R$1,828.49
-11|R$720.00|R$895.23|R$1,500.00|R$1,865.06
-12|R$780.00|R$989.23|R$1,500.00|R$1,902.36
-13|R$840.00|R$1,086.63|R$1,500.00|R$1,940.41
-14|R$900.00|R$1,187.53|R$1,500.00|R$1,979.22
-15|R$960.00|R$1,292.03|R$1,500.00|R$2,018.80
-16|R$1,020.00|R$1,400.24|R$1,500.00|R$2,059.18
-17|R$1,080.00|R$1,512.26|R$1,500.00|R$2,100.36
-18|R$1,140.00|R$1,628.20|R$1,500.00|R$2,142.37
-19|R$1,200.00|R$1,748.17|R$1,500.00|R$2,185.22
-20|R$1,260.00|R$1,872.29|R$1,500.00|R$2,228.92
-21|R$1,320.00|R$2,000.68|R$1,500.00|R$2,273.50
-22|R$1,380.00|R$2,133.45|R$1,500.00|R$2,318.97
-23|R$1,440.00|R$2,270.73|R$1,500.00|R$2,365.35
-TOTAL| |R$23,917.53| |R$60,501.36
+7|R$480.00|R$551.37|R$2,500.00|R$2,871.71
+8|R$540.00|R$632.70|R$2,500.00|R$2,929.15
+9|R$600.00|R$717.06|R$2,500.00|R$2,987.73
+10|R$660.00|R$804.54|R$2,500.00|R$3,047.49
+11|R$720.00|R$895.23|R$2,500.00|R$3,108.44
+12|R$780.00|R$989.23|R$2,500.00|R$3,170.60
+13|R$840.00|R$1,086.63|R$2,500.00|R$3,234.02
+14|R$900.00|R$1,187.53|R$2,500.00|R$3,298.70
+15|R$960.00|R$1,292.03|R$2,500.00|R$3,364.67
+16|R$1,020.00|R$1,400.24|R$2,500.00|R$3,431.96
+17|R$1,080.00|R$1,512.26|R$2,500.00|R$3,500.60
+18|R$1,140.00|R$1,628.20|R$2,500.00|R$3,570.62
+19|R$1,200.00|R$1,748.17|R$2,500.00|R$3,642.03
+20|R$1,260.00|R$1,872.29|R$2,500.00|R$3,714.87
+21|R$1,320.00|R$2,000.68|R$2,500.00|R$3,789.17
+22|R$1,380.00|R$2,133.45|R$2,500.00|R$3,864.95
+23|R$1,440.00|R$2,270.73|R$2,500.00|R$3,942.25
+TOTAL| |R$23,917.53| |R$83,488.94
 
-Redução de custos média no período|VPL|IBC|Payback em meses
+**Redução de custos média no período**|**VPL**|**IBC**|**Payback em meses**
 :-----:|:-----:|:-----:|:-----:
-R$725.00|-R$36,583.83|0.40|50
+R$725.00|-R$59,571.41|0.29|82
 
 # Benefícios
 ## Benefícios Diretos
