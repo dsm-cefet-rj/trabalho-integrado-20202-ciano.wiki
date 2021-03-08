@@ -12,39 +12,39 @@ A receita do projeto é proveniente da redução de custos da biblioteca princip
 Para o cálculo da despesa, consideramos um valor de R$1500 reais relativos à infraestrutura da aplicação (contratação de serviços de hospedagem e cloud). A mão de obra, para fins de corte de custos, será da própria universidade, através de uma parceria com os cursos da área de TI, sendo disponibilizadas quatro bolsas de iniciação científica para desenvolvedores no valor de R$500,00, totalizando R$2000,00 de mão de obra técnica. Além disso, seriam gastos mais R$2400 para a contratação de um gestor de projetos. No total estimamos R$5900,00 de custos com despesas nos primeiros 7 meses de construção e suporte inicial da aplicação. Depois desse prazo, estimamos somente o custo com infraestrutura e a contratação de um dos bolsistas com o salário de R$1000,00 para dar suporte meio-período à aplicação. 
 
 ## Tabela Financeira
-**Mês**|**Receita**|**VF Receita**|**Despesa**|**VF Despesa**
+**Mês**|**Receita**|**VP Receita**|**Despesa**|**VP Despesa**
 :-----:|:-----:|:-----:|:-----:|:-----:
 0|R$0.00|R$0.00|R$5,900.00|R$5,900.00
-1|R$0.00|R$0.00|R$5,900.00|R$6,018.00
-2|R$0.00|R$0.00|R$5,900.00|R$6,138.36
-3|R$0.00|R$0.00|R$5,900.00|R$6,261.13
-4|R$300.00|R$324.73|R$5,900.00|R$6,386.35
-5|R$360.00|R$397.47|R$5,900.00|R$6,514.08
-6|R$420.00|R$472.99|R$5,900.00|R$6,644.36
-7|R$480.00|R$551.37|R$2,500.00|R$2,871.71
-8|R$540.00|R$632.70|R$2,500.00|R$2,929.15
-9|R$600.00|R$717.06|R$2,500.00|R$2,987.73
-10|R$660.00|R$804.54|R$2,500.00|R$3,047.49
-11|R$720.00|R$895.23|R$2,500.00|R$3,108.44
-12|R$780.00|R$989.23|R$2,500.00|R$3,170.60
-13|R$840.00|R$1,086.63|R$2,500.00|R$3,234.02
-14|R$900.00|R$1,187.53|R$2,500.00|R$3,298.70
-15|R$960.00|R$1,292.03|R$2,500.00|R$3,364.67
-16|R$1,020.00|R$1,400.24|R$2,500.00|R$3,431.96
-17|R$1,080.00|R$1,512.26|R$2,500.00|R$3,500.60
-18|R$1,140.00|R$1,628.20|R$2,500.00|R$3,570.62
-19|R$1,200.00|R$1,748.17|R$2,500.00|R$3,642.03
-20|R$1,260.00|R$1,872.29|R$2,500.00|R$3,714.87
-21|R$1,320.00|R$2,000.68|R$2,500.00|R$3,789.17
-22|R$1,380.00|R$2,133.45|R$2,500.00|R$3,864.95
-23|R$1,440.00|R$2,270.73|R$2,500.00|R$3,942.25
-TOTAL| |R$23,917.53| |R$101,331.22
+1|R$0.00|R$0.00|R$5,900.00|R$5,784.31
+2|R$0.00|R$0.00|R$5,900.00|R$5,670.90
+3|R$0.00|R$0.00|R$5,900.00|R$5,559.70
+4|R$300.00|R$277.15|R$5,900.00|R$5,450.69
+5|R$360.00|R$326.06|R$5,900.00|R$5,343.81
+6|R$420.00|R$372.95|R$5,900.00|R$5,239.03
+7|R$480.00|R$417.87|R$4,900.00|R$4,265.74
+8|R$540.00|R$460.88|R$4,900.00|R$4,182.10
+9|R$600.00|R$502.05|R$4,900.00|R$4,100.10
+10|R$660.00|R$541.43|R$4,900.00|R$4,019.71
+11|R$720.00|R$579.07|R$4,900.00|R$3,940.89
+12|R$780.00|R$615.02|R$4,900.00|R$3,863.62
+13|R$840.00|R$649.35|R$4,900.00|R$3,787.86
+14|R$900.00|R$682.09|R$4,900.00|R$3,713.59
+15|R$960.00|R$713.29|R$4,900.00|R$3,640.77
+16|R$1,020.00|R$743.01|R$4,900.00|R$3,569.38
+17|R$1,080.00|R$771.30|R$4,900.00|R$3,499.40
+18|R$1,140.00|R$798.18|R$4,900.00|R$3,430.78
+19|R$1,200.00|R$823.72|R$4,900.00|R$3,363.51
+20|R$1,260.00|R$847.94|R$4,900.00|R$3,297.56
+21|R$1,320.00|R$870.90|R$4,900.00|R$3,232.90
+22|R$1,380.00|R$892.64|R$4,900.00|R$3,169.51
+23|R$1,440.00|R$913.18|R$4,900.00|R$3,107.36
+TOTAL| |R$12,798.10| |R$101,133.23
 
 Obs: todos os cálculos foram realizados considerando a taxa SELIC (2% ao ano)
 
 **Redução de custos média no período**|**VPL**|**IBC**|**Payback em meses**
 :-----:|:-----:|:-----:|:-----:
-R$725.00|-R$77,413.69|0.24|107
+R$533.25|-R$88,335.13|0.13|166
 
 # Benefícios
 ## Benefícios Diretos
