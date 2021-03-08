@@ -39,6 +39,7 @@ Para o cálculo da despesa, consideramos um valor de R$1500 reais relativos à i
 22|R$1,380.00|R$2,133.45|R$2,500.00|R$3,864.95
 23|R$1,440.00|R$2,270.73|R$2,500.00|R$3,942.25
 TOTAL| |R$23,917.53| |R$101,331.22
+
 Obs: todos os cálculos foram realizados considerando a taxa SELIC (2% ao ano)
 
 **Redução de custos média no período**|**VPL**|**IBC**|**Payback em meses**
