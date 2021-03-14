@@ -1,4 +1,3 @@
-# Planejamento do Escopo e Tempo
-## WBS
+# WBS
 
-## Cronograma
+# Cronograma
