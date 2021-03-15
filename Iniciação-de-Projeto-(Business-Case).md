@@ -101,6 +101,6 @@ No cenário pandêmico atual, a implementação desse tipo de plataforma se most
 
 # Riscos
 ### Mercado saturado.
-O mercado no qual o software se encontra já é bastante saturado de soluções ERP que podem suprir as necessidades da biblioteca.
+O mercado no qual o software se encontra já é bastante saturado de soluções ERP que podem suprir as necessidades da biblioteca. Então o projeto corre risco de não conseguir captar clientes suficientes.
 ### Falta de recursos para implantação
-Por se tratar do contexto universitário, pode-se encontrar problemas com relação a verba para implementação e manutenção do sistema. Existem situações como o sucateamento das universidades públicas, e a inadimplência de alunos em diversas instituições privadas que podem trazer riscos às finanças da instituição, comprometendo o financiamento do projeto.
+Por se tratar do contexto universitário, pode-se encontrar problemas com relação a verba para assinatura e manutenção do sistema. Existem situações como o sucateamento das universidades públicas, e a inadimplência de alunos em diversas instituições privadas que podem trazer riscos às finanças da instituição, comprometendo o financiamento do projeto.
