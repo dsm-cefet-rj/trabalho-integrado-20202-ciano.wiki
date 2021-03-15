@@ -9,6 +9,35 @@ O contexto onde o sistema está envolvido é o de instituições universitárias
 ## Receita
 A receita do projeto é proveniente da redução de custos da biblioteca principalmente com perdas no acervo e com a economia de papel nos processos principais (empréstimos de livros, emissão de comprovantes, etc.). Nos primeiros quatro meses não prospectamos redução, por se tratar do desenvolvimento do projeto. A partir do 4 mês, planejamos um crescimento progressivo na redução dos custos. Calculando a redução de custos mensal média no período de R$725,00 no final dos 24 meses, o projeto teria payback em cerca de mais 166 meses. Lembrando que se trata de um projeto estrutural da biblioteca, sem pretensão comercial.
 
+### Planilha Receitas Mensais
+**Mês**|**Clientes**|**Receita**
+:-----:|:-----:|:-----:
+0|0|R$0.00
+1|0|R$0.00
+2|0|R$0.00
+3|0|R$0.00
+4|0|R$0.00
+5|0|R$0.00
+6|0|R$0.00
+7|2|R$3,000.00
+8|5|R$7,500.00
+9|8|R$12,000.00
+10|12|R$18,000.00
+11|15|R$22,500.00
+12|20|R$30,000.00
+13|24|R$36,000.00
+14|29|R$43,500.00
+15|34|R$51,000.00
+16|37|R$55,500.00
+17|40|R$60,000.00
+18|41|R$61,500.00
+19|43|R$64,500.00
+20|44|R$66,000.00
+21|48|R$72,000.00
+22|50|R$75,000.00
+23|50|R$75,000.00
+Total| |R$753,000.00
+
 ## Despesa
 Para o cálculo das despesas, consideramos um valor de R$4000 reais relativos à infraestrutura da aplicação (contratação de serviços de hospedagem e cloud). A mão de obra será composta de um gerente de projetos, um analista de requisitos, um desenvolvedor pleno e dois bolsistas de extensão através de uma parceria com a universidade principal. Também será utilizado um orçamento inicial de R$2000 reais para marketing de divulgação, sendo dobrado nos meses finais para impulsionar a continuidade da plataforma.
 
