@@ -7,7 +7,7 @@ O contexto onde o sistema está envolvido é o de instituições universitárias
 
 # Valor Presente Líquido
 ## Receita
-A receita do projeto é proveniente da redução de custos da biblioteca principalmente com perdas no acervo e com a economia de papel nos processos principais (empréstimos de livros, emissão de comprovantes, etc.). Nos primeiros quatro meses não prospectamos redução, por se tratar do desenvolvimento do projeto. A partir do 4 mês, planejamos um crescimento progressivo na redução dos custos. Calculando a redução de custos mensal média no período de R$725,00 no final dos 24 meses, o projeto teria payback em cerca de mais 166 meses. Lembrando que se trata de um projeto estrutural da biblioteca, sem pretensão comercial.
+A receita do projeto será através da escala da aplicação para mais bibliotecas. A mensalidade custará R$1500 para cada biblioteca. Calculamos uma projeção de 50 bibliotecas utilizando o software até o final dos 24 meses.
 
 ### Planilha Receitas Mensais
 **Mês**|**Clientes**|**Receita**
