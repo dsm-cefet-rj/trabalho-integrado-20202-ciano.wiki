@@ -40,6 +40,7 @@ Total| |R$753,000.00
 
 ## Despesa
 Para o cálculo das despesas, consideramos um valor de R$4000 reais relativos à infraestrutura da aplicação (contratação de serviços de hospedagem e cloud). A mão de obra será composta de um gerente de projetos, um analista de requisitos, um desenvolvedor pleno e dois bolsistas de extensão através de uma parceria com a universidade principal. Também será utilizado um orçamento inicial de R$2000 reais para marketing de divulgação, sendo dobrado nos meses finais para impulsionar a continuidade da plataforma.
+Nos três primeiros meses, executaremos a fase de planejamento e análise do projeto, e portanto serão contratados apenas o gerente de projeto, o analista de requisitos e o desenvolvedor pleno para arquitetura do sistema. Após esse período, serão contratados os bolsistas e o analista de requisitos será liberado. Após o 7 mês, serão gastos R$2000 mensais para marketing, com o objetivo de capturar os clientes necessários para a viabilização do projeto. Nos últimos 6 meses de projeto, dobraremos o investimento em marketing com o objetivo de impulsionar o uso do software para mais bibliotecas.
 
 ### Planilha de despesas mensais
 **Custo**|**Valor**
