@@ -12,16 +12,27 @@ A receita do projeto é proveniente da redução de custos da biblioteca princip
 ## Despesa
 Para o cálculo das despesas, consideramos um valor de R$4000 reais relativos à infraestrutura da aplicação (contratação de serviços de hospedagem e cloud). A mão de obra será composta de um gerente de projetos, um analista de requisitos, um desenvolvedor pleno e dois bolsistas de extensão através de uma parceria com a universidade principal. Também será utilizado um orçamento inicial de R$2000 reais para marketing de divulgação, sendo dobrado nos meses finais para impulsionar a continuidade da plataforma.
 
-**Mão de Obra**| 
-:-----:|:-----:
-Custo|Valor
-Analista de requisitos|R$5,000.00
-Gerente de projeto|R$7,000.00
-Desenvolvedor pleno|R$5,000.00
-Desenvolvedores bolsistas|R$1,200.00
-Cloud|R$4,000.00
-Marketing|R$2,000.00
-Total|R$19,200.00
++---------------------------+-------------+
+| Custos mensais              |             |
++---------------------------+-------------+
+| Custo                     | Valor       |
++---------------------------+-------------+
+| Analista de requisitos    | R$5,000.00  |
++---------------------------+-------------+
+| Gerente de projeto        | R$7,000.00  |
++---------------------------+-------------+
+| Desenvolvedor pleno       | R$5,000.00  |
++---------------------------+-------------+
+| Desenvolvedores bolsistas | R$1,200.00  |
++---------------------------+-------------+
+| Cloud                     | R$4,000.00  |
++---------------------------+-------------+
+| Marketing                 | R$2,000.00  |
++---------------------------+-------------+
+| Total                     | R$19,200.00 |
++---------------------------+-------------+
+
+
 ## Tabela Financeira
 **Mês**|**Receita**|**VP Receita**|**Despesa**|**VP Despesa**
 :-----:|:-----:|:-----:|:-----:|:-----:
