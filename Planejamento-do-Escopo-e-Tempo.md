@@ -1,3 +1,3 @@
 # WBS (EAP)
-![image](https://imgur.com/gq2H8XZ)
+![image](https://i.imgur.com/gq2H8XZ.jpg)
 # Cronograma
