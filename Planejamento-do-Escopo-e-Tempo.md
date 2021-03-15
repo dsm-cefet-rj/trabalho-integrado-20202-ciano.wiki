@@ -1,5 +1,6 @@
 # WBS (EAP)
 ![image](https://i.imgur.com/gq2H8XZ.jpg)
+
 # Cronograma
 | Planejamento                                                                   | 70,5 dias | 15/03/21 08:00 | 21/06/21 13:00 |          |
 |--------------------------------------------------------------------------------|-----------|----------------|----------------|----------|
@@ -35,6 +36,7 @@
 | Elaboração do manual de operação (MOP)                                         | 1 dia     | 25/03/21 08:00 | 25/03/21 17:00 | 30       |
 | Elaboração do material para treinamentos                                       | 1 dia     | 17/06/21 13:00 | 18/06/21 13:00 | 69;59;64 |
 | Elaboração do documento do plano de artefatos                                  | 1 dia     | 18/06/21 13:00 | 21/06/21 13:00 | 32       |
+|--------------------------------------------------------------------------------|-----------|----------------|----------------|----------|
 | Análise                                                                        | 16,5 dias | 23/03/21 13:00 | 14/04/21 17:00 |          |
 | Etapa 6: Análise Funcional                                                     | 5,5 dias  | 23/03/21 13:00 | 30/03/21 17:00 | 2        |
 | Realização de reunião para aprofundamento dos requisitos e casos de uso        | 0,5 dias  | 23/03/21 13:00 | 23/03/21 17:00 | 8        |
@@ -55,6 +57,7 @@
 | Levantamento de infraestrutura necessária                                      | 0,5 dias  | 13/04/21 08:00 | 13/04/21 13:00 | 26;45;49 |
 | Definição da infraestrutura a ser utilizada                                    | 0,5 dias  | 13/04/21 13:00 | 13/04/21 17:00 | 51       |
 | Instalação dos softwares necessários para desenvolvimento                      | 3 dias    | 12/04/21 08:00 | 14/04/21 17:00 | 25       |
+|--------------------------------------------------------------------------------|-----------|----------------|----------------|----------|
 | Construção                                                                     | 37,5 dias | 15/04/21 08:00 | 07/06/21 13:00 | 34       |
 | Etapa 10: Planejamento dos sprints                                             | 2,5 dias  | 15/04/21 08:00 | 19/04/21 13:00 | 35       |
 | Planejamento das funcionalidades divididas pelos sprints                       | 1 dia     | 15/04/21 08:00 | 15/04/21 17:00 | 45       |
@@ -66,6 +69,7 @@
 | Construção Front-End                                                           | 30 dias   | 21/04/21 13:00 | 02/06/21 13:00 | 61       |
 | Modelagem do banco de dados                                                    | 5 dias    | 19/04/21 13:00 | 26/04/21 13:00 | 40       |
 | Construção Backend                                                             | 30 dias   | 26/04/21 13:00 | 07/06/21 13:00 | 63       |
+|--------------------------------------------------------------------------------|-----------|----------------|----------------|----------|
 | Homologação e Testes                                                           | 24 dias   | 07/06/21 13:00 | 09/07/21 13:00 | 54       |
 | Etapa 12: Testes Unitários                                                     | 8 dias    | 07/06/21 13:00 | 17/06/21 13:00 | 60       |
 | Revisão de caderno de testes                                                   | 1 dia     | 07/06/21 13:00 | 08/06/21 13:00 |          |
@@ -79,6 +83,7 @@
 | Revisão de caderno de testes                                                   | 1 dia     | 29/06/21 13:00 | 30/06/21 13:00 |          |
 | Execução do caderno de testes                                                  | 5 dias    | 30/06/21 13:00 | 07/07/21 13:00 | 75       |
 | Elaboração de relatório de testes                                              | 2 dias    | 07/07/21 13:00 | 09/07/21 13:00 | 76       |
+|--------------------------------------------------------------------------------|-----------|----------------|----------------|----------|
 | Produção                                                                       | 66 dias   | 09/07/21 13:00 | 11/10/21 13:00 | 65       |
 | Etapa 15: Enviar o sistema para produção                                       | 16 dias   | 09/07/21 13:00 | 02/08/21 13:00 |          |
 | Revisão do MOP                                                                 | 2 dias    | 09/07/21 13:00 | 13/07/21 13:00 | 31       |
@@ -91,6 +96,7 @@
 | Etapa 17: Aceitação Final                                                      | 6 dias    | 02/08/21 13:00 | 10/08/21 13:00 | 79       |
 | Preparação da documentação final                                               | 5 dias    | 02/08/21 13:00 | 09/08/21 13:00 | 83       |
 | Reunião de finalização do projeto                                              | 1 dia     | 09/08/21 13:00 | 10/08/21 13:00 | 88       |
+|--------------------------------------------------------------------------------|-----------|----------------|----------------|----------|
 | Capacitações                                                                   | 54 dias   | 09/07/21 13:00 | 23/09/21 13:00 | 65       |
 | Etapa 18: Treinamento usuários                                                 | 54 dias   | 09/07/21 13:00 | 23/09/21 13:00 |          |
 | Revisão do material de treinamento                                             | 3 dias    | 09/07/21 13:00 | 14/07/21 13:00 | 32       |
