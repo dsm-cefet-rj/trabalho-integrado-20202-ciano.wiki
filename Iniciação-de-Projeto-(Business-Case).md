@@ -84,17 +84,6 @@ TOTAL|R$753,000.00|R$532,869.06|R$460,200.00|R$366,395.75
 
 Obs: todos os cálculos foram realizados considerando a taxa SELIC (2% ao ano)
 
-**Mão de Obra**| 
-:-----:|:-----:
-Custo|Valor
-Analista de requisitos|R$5,000.00
-Gerente de projeto|R$7,000.00
-Desenvolvedor pleno|R$5,000.00
-Desenvolvedores bolsistas|R$1,200.00
-Cloud|R$4,000.00
-Marketing|R$2,000.00
-Total|R$19,200.00
-
 # Benefícios
 ## Benefícios Diretos
 O projeto proposto visa implementar uma estrutura que viabilize diversas melhorias nos processos principais referentes à biblioteca universitária. Dentre elas destacamos:
