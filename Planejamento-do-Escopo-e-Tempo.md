@@ -1,6 +1,6 @@
 # WBS (EAP)
-![EAP](https://imgur.com/CzveiPL)
+![EAP](https://i.imgur.com/CzveiPL.jpg)
 
 # Cronograma
-![CRONOGRAMA 1](https://imgur.com/kcQpbfB)
-![CRONOGRAMA 2](https://imgur.com/rPoBhFB)
+![CRONOGRAMA 1](https://i.imgur.com/kcQpbfB.jpg)
+![CRONOGRAMA 2](https://i.imgur.com/rPoBhFB.jpg)
