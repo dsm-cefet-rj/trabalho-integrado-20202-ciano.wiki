@@ -82,6 +82,11 @@ Total|R$19,200.00
 23|R$75,000.00|R$47,561.69|R$21,200.00|R$13,444.11
 TOTAL|R$753,000.00|R$532,869.06|R$460,200.00|R$366,395.75
 
+### Resultado
+| Redução de custos média no período | VPL          | IBC  | Payback em meses |
+| ---------------------------------- | ------------ | ---- | ---------------- |
+| R$22,202.88                        | R$166,473.31 | 1.45 | 7                |
+
 Obs: todos os cálculos foram realizados considerando a taxa SELIC (2% ao ano)
 
 # Benefícios
