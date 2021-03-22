@@ -83,7 +83,7 @@ Total|R$19,200.00
 TOTAL|R$753,000.00|R$532,869.06|R$460,200.00|R$366,395.75
 
 ### Resultado
-| Redução de custos média no período | VPL          | IBC  | Payback em meses |
+| Entrada média no período | VPL          | IBC  | Payback em meses |
 | ---------------------------------- | ------------ | ---- | ---------------- |
 | R$22,202.88                        | R$166,473.31 | 1.45 | 7                |
 
