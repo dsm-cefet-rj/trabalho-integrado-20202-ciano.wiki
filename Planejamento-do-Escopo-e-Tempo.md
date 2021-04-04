@@ -7,7 +7,7 @@
 * Término do Projeto: 27/05/2021
 
 ## Cronograma de Marcos:
-* 01/04 - Primeira Grande Entrega
+* 08/04 - Primeira Grande Entrega
 * 20/05 - Segunda Grande Entrega
 * 27/05 - Testes Finais e data limite para término do projeto
 
@@ -19,8 +19,8 @@
 * 11/03/2021 - Gerencimento do Estado com Redux 
 * 18/03/2021 - Carga no Back-end mockado
 * 25/03/2021 - Estilização do Front-end
-* 01/04/2021 - Entrega do Front-end
-* 08/04/2021 - Implementação Node.js, Express, Servlets
+* 01/04/2021 - Revisão do Front-end
+* 08/04/2021 - Entrega do Front-end e Implementação Node.js, Express, Servlets
 * 15/04/2021 - Modelagem e MongoDB
 * 22/04/2021 - Autenticação e controle de acesso
 * 29/04/2021 - Documentação API Rest
