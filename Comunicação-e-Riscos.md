@@ -8,10 +8,10 @@ A frequência com a qual as comunicações acontecerão dependerá da informaç�
 - Chats individuais do MS Teams (assuntos individuais)
 
 ## Esquema de Comunicações					
-Nome do Projeto: Biblioteca Universitária.				
-Gerente de projeto: Filipe.			
-Data: 5-04-2021.
-Nº da versão do documento: 1.0.
+- Nome do Projeto: Biblioteca Universitária		
+- Gerente de projeto: Filipe		
+- Data: 5-04-2021
+- Nº da versão do documento: 1.0
 
 | Tipo de comunicação      | Público-alvo                                                      | Método                     | Frequência                                                  | Formato                                       | Remetente                             |
 | ------------------------ | ----------------------------------------------------------------- | -------------------------- | ----------------------------------------------------------- | --------------------------------------------- | ------------------------------------- |
