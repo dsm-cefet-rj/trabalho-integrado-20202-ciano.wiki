@@ -22,3 +22,10 @@ Na análise e planejamento dos riscos, elaboramos as seguintes planilhas:
 
 ## Análise Qualitativa dos Riscos
 ![AQ](https://i.imgur.com/zgyJQzw.png)
+
+## Análise Quantitativa dos Riscos
+Realizamos a análise considerando 5 riscos para exemplificação:
+![Gráfico Quantitativo](https://i.imgur.com/1YDNIu4.png)
+### Planilha
+![planilha](https://i.imgur.com/5QQUGJp.png)
+![planilha probabilidade](https://i.imgur.com/vi0MyZy.png)
