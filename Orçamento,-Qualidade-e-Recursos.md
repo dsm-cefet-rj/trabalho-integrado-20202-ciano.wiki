@@ -1,6 +1,6 @@
 # Orçamento
-
-
+A planilha com o orçamento completo do projeto está no link: https://drive.google.com/file/d/1ABUjkqCVpfajQfxi57GUHZQK_rK7pAGp/view?usp=sharing.
+![Orcamento](https://i.imgur.com/uBRWGi9.png)
 
 # Qualidade
 Para o controle da qualidade do projeto, trabalharemos em duas frentes principais:
