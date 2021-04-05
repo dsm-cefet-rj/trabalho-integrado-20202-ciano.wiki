@@ -6,7 +6,7 @@
 
 
 ### Diagrama de Causa-efeito (Ishikawa, espinha de peixe)
-![Diagrama Espinha](https://imgur.com/0pCDBOZ)
+![Diagrama Espinha](https://i.imgur.com/0pCDBOZ.jpg)
 
 # Recursos
 
@@ -27,7 +27,7 @@
 * Software de Acompanhamento do Projeto (Project Libre)
 
 ### Matriz de Responsabilidade (RACI)
-![RACI](https://imgur.com/Mg4NwAr)
+![RACI](https://i.imgur.com/Mg4NwAr.jpg)
 
 ### Estrutura Analítica dos Recursos (EAR)
-![EAR](https://imgur.com/ja4JSv9)
+![EAR](https://i.imgur.com/ja4JSv9.jpg)
