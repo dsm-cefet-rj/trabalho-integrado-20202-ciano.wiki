@@ -14,9 +14,10 @@
 
 ### Recursos Físicos
 * Computador pessoal
+* Internet
+* Instalação Elétrica
 
 ### Ferramentas
-* Internet
 * Software de versionamento de código (Git)
 * Plataforma de repositórios online (GitHub)
 * Editor de código-fonte (VSCode)
