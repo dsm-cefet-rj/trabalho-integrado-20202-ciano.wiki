@@ -24,7 +24,7 @@
 * Plataforma de Comunicação (MSTeams)
 * Software de Acompanhamento do Projeto (Project Libre)
 
-### Matriz RACI
+### Matriz de Responsabilidade (RACI)
 imagem RACI
 
 ### Estrutura Analítica dos Recursos (EAR)
