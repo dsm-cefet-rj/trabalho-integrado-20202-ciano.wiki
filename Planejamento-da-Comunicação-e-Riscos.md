@@ -11,6 +11,7 @@ A frequência com a qual as comunicações acontecerão dependerá da informaç�
 ![Esquema](https://i.imgur.com/GmCyCNL.png)
 
 # Riscos
+Na análise e planejamento dos riscos, elaboramos as seguintes planilhas:
 ## EAR
 ![EAR](https://i.imgur.com/0FzTxiM.png)
 ![EAR Cards](https://i.imgur.com/YLbPus0.png)
