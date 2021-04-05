@@ -14,6 +14,7 @@ Nas inspeções, iremos buscar falhas em várias frentes do desenvolvimento. Ser
 ![Diagrama Espinha](https://i.imgur.com/0pCDBOZ.jpg)
 
 ### Gráfico de Pareto
+![Gráfico de Pareto](https://i.imgur.com/FvLaW9y.jpg)
 
 # Recursos
 
