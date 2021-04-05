@@ -9,9 +9,12 @@ Após as entregas principais da aplicação, serão realizados testes de três t
 Dessa forma, garantimos a qualidade e traçamos o comportamento de cada parte do software de forma individual, dentro do seu contexto de usuário e dentro do contexto maior da aplicação.
 ## Inspeções
 Nas inspeções, iremos buscar falhas em várias frentes do desenvolvimento. Será inspecionado o código fonte do software, buscando identificar pontos de melhoria na otimização do código e na adequação às práticas de Clean Code. A documentação do sistema também passará por inspeções, a fim de garantir a integridade dos documentos e a adequação aos padrões estabelecidos no começo do projeto. Também será analisada a documentação proveniente dos testes, para obter uma noção real de como as partes do software estão funcionando, e de quais precisam ser revistas pelo time de desenvolvimento. As inspeções também ocorrerão após as principais entregas do projeto, sendo o front-end e o back-end.
+
 ## Ferramentas de Qualidade
 ### Diagrama de Causa-efeito (Ishikawa, espinha de peixe)
 ![Diagrama Espinha](https://i.imgur.com/0pCDBOZ.jpg)
+### Diagrama de Pareto
+![Diagrama Pareto](https://i.imgur.com/FvLaW9y.jpg)
 
 # Recursos
 
