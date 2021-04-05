@@ -5,6 +5,8 @@
 # Qualidade
 
 
+### Diagrama de Causa-efeito (Ishikawa, espinha de peixe)
+imagem ESPINHA
 
 # Recursos
 
