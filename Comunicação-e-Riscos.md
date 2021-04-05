@@ -1,5 +1,9 @@
 # Comunicação
-
+## Esquema de Comunicações					
+Nome do Projeto: Biblioteca Universitária					
+Gerente de projeto: Filipe					
+Data: 5-04-2021
+Nº da versão do documento: 1.0		
 | Tipo de comunicação      | Público-alvo                                                      | Método                     | Frequência                                                  | Formato                                       | Remetente                             |
 | ------------------------ | ----------------------------------------------------------------- | -------------------------- | ----------------------------------------------------------- | --------------------------------------------- | ------------------------------------- |
 | Agendamento das reuniões | Todas as partes interessadas                                      | Canal Ciano - MS Teams     | Uma vez, definindo todo o cronograma de reuniões do projeto | Texto simples, confirmando agendamento        | Gerente do Projeto                    |
