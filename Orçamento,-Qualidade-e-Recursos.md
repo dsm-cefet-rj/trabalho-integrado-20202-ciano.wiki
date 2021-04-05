@@ -15,6 +15,18 @@ Nas inspeções, iremos buscar falhas em várias frentes do desenvolvimento. Ser
 
 ### Gráfico de Pareto
 ![Gráfico de Pareto](https://i.imgur.com/FvLaW9y.jpg)
+#### Tabela
+| DEFEITO                   | FREQUÊNCIA | PORCENTAGEM | ACUMULADO |
+|---------------------------|------------|-------------|-----------|
+| Falta de treinamento      | 45         | 45%         | 45%       |
+| Divisão de Tarefas        | 20         | 20%         | 65%       |
+| Falta de tempo            | 15         | 15%         | 80%       |
+| Bugs                      | 9          | 9%          | 89%       |
+| Mudanças excessivas       | 4          | 4%          | 93%       |
+| Equipamento insuficiente  | 3          | 3%          | 96%       |
+| Indisponibilidade da Rede | 3          | 3%          | 99%       |
+| Baixas na Equipe          | 1          | 1%          | 100%      |
+| Soma                      | 100        |             |           |
 
 # Recursos
 
