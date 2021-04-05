@@ -24,3 +24,12 @@ A frequência com a qual as comunicações acontecerão dependerá da informaç�
 | Solicitação de mudanças  | Gerente do projeto                                                | Canal Ciano - MS Teams     | Quando necessário                                           | Escrito                                       | Qualquer parte interessada do projeto |
 
 # Riscos
+## EAR
+![EAR](https://i.imgur.com/0FzTxiM.png)
+![EAR Cards](https://i.imgur.com/YLbPus0.png)
+
+## Impacto
+![Impacto](https://i.imgur.com/Yzo731z.png)
+
+## Análise Qualitativa dos Riscos
+![AQ](https://i.imgur.com/zgyJQzw.png)
