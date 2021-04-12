@@ -1,11 +1,54 @@
 # Planejamento da Comunicação
-## Descrição
-Neste documento ficam registradas as principais normas a serem consideradas durante todo o desenvolvimento do projeto, relativas à comunicação. Toda a comunicação acontecerá no idioma Português (Brasil), contendo termos técnicos em Inglês. Os formatos são variados, dependendo do contexto da comunicação, por exemplo: e-mail, reuniões por vídeo chamada (MS Teams), ou ligações telefônicas. O nível de detalhe será técnico, porém mais simplificado para amplo entendimento (stakeholders, time de gestão).
+Neste documento ficam registradas as principais normas a serem consideradas durante todo o desenvolvimento do projeto, relativas à comunicação. Toda a comunicação acontecerá no idioma Português (Brasil), contendo termos técnicos em Inglês. Os formatos principais serão através de publicações/mensagens e chamadas de áudio no MS Teams. O nível de detalhe será técnico.
+A frequência com a qual as comunicações acontecerão dependerá da informação em si. A tecnologia principal para a comunicação será o MS Teams, e o e-mail Outlook como reserva.
 
-A frequência com a qual as comunicações acontecerão dependerá da informação em si, podendo ser semanal, diária, ao final ou início do projeto ou pontual. Serão marcadas todas as reuniões principais no começo do projeto, definindo assim um calendário de reuniões. Dentre elas estão as reuniões principais do Scrum (daily meetings, retrospective e review), e as reuniões de entrega das principais partes (backend e frontend). O responsável por comunicar as principais tarefas será o gerente de projeto, juntamente à equipe de gestão. As tecnologias usadas para o gerenciamento da comunicação serão:
-- Email (Outlook)
-- MS Teams - Grupo Ciano (Publicações e vídeo conferências)
-- Chats individuais do MS Teams (assuntos individuais)
+## Padrão para relatórios de inspeção
+O padrão para os relatórios de inspeção no MS Teams é:
+```
+RELATÓRIO DE INSPEÇÃO data na qual foi executado
+Resultado geral breve: aqui vai um resumo breve do resultado, pra amplo entendimento.
+Pontos não entregues: aqui vão pontos da entrega atual que não foram entregues.
+•	Ponto 1
+•	Ponto 2
+•	Ponto 3
+Bugs: informe de quais bugs precisam ser resolvidos.
+•       Bug 1
+•	Bug 2
+•	Bug 3
+Assinatura: quem está assinando a publicação.
+```
+
+## Padrão para solicitação de mudanças no Teams
+O padrão para as publicações de solicitações de mudanças no MS Teams é:
+```
+SOLICITAÇÃO DE MUDANÇAS EM nome do grupo a qual a mudança se direciona (gestão ou dev)
+Título: título da mudança
+Resumo geral breve: aqui vai um resumo breve da mudança, pra amplo entendimento.
+Pontos específicos: aqui vão pontos específicos não relatados com profundidade no resumo, com as justificativas e observações dos mesmos ao lado.
+•	Ponto 1
+•	Ponto 2
+•	Ponto 3
+Assinatura: quem está assinando a publicação (pode ser um ou mais integrantes do grupo)
+```
+
+## Padrão para publicação de status
+Semanalmente será postada uma mensagem no canal do Teams pelos times de gestão e psw identificando os pontos a serem trabalhados na semana, e os feedbacks da semana anterior. 
+O padrão é:
+```
+STATUS DO PROJETO EM nome do grupo a qual o status corresponde (gestão ou dev)
+Semana: Semana correspondente a entrega
+Título: Título da tarefa correspondente
+Resumo geral breve: aqui vai um resumo breve do que deveria ser entregue, pra amplo entendimento.
+O que foi entregue: aqui vão as entregas feitas e suas descrições.
+•	Entrega 1
+•	Entrega 2
+O que não foi entregue/bugs: aqui vão as pendências/bugs nas funcionalidades da semana e suas descrições.
+•	Pendência 1
+•	Pendência 2
+Feedback do professor: aqui vai o feedback do professor na avaliação semanal.
+Proposta de solução: aqui vai uma proposta de solução, ou plano de ação para resolver essas pendências.
+Assinatura: quem está assinando a publicação (pode ser um ou mais integrantes do grupo)
+```
 
 ## Esquema de Comunicações					
 ![Esquema](https://i.imgur.com/GmCyCNL.png)
