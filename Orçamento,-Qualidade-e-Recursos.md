@@ -1,8 +1,8 @@
 # Orçamento
-A planilha com o orçamento completo do projeto está no link: https://drive.google.com/file/d/1ABUjkqCVpfajQfxi57GUHZQK_rK7pAGp/view?usp=sharing.
+A planilha com o orçamento completo do projeto está no link: https://cefetrjbr.sharepoint.com/sites/2020_2-TI-Ciano/_layouts/15/Doc.aspx?OR=teams&action=edit&sourcedoc={88716BC2-AF52-4DA3-879C-05EFF04A33CB}
 
 
-![Orcamento](https://i.imgur.com/uBRWGi9.png)
+![Orcamento](https://i.imgur.com/xl7PEEm.png)
 
 # Qualidade
 Para o controle da qualidade do projeto, trabalharemos em duas frentes principais:
