@@ -51,7 +51,7 @@ Assinatura: quem está assinando a publicação (pode ser um ou mais integrantes
 ```
 
 ## Esquema de Comunicações					
-![Esquema](https://i.imgur.com/GmCyCNL.png)
+![Esquema](https://i.imgur.com/8fVAYax.png)
 
 # Riscos
 Na análise e planejamento dos riscos, elaboramos as seguintes planilhas:
