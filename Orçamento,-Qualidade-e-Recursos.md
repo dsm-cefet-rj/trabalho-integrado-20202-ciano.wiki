@@ -1,5 +1,5 @@
 # Orçamento
-A planilha com o orçamento completo do projeto está no link: https://cefetrjbr.sharepoint.com/sites/2020_2-TI-Ciano/_layouts/15/Doc.aspx?OR=teams&action=edit&sourcedoc={88716BC2-AF52-4DA3-879C-05EFF04A33CB}
+A planilha com o orçamento completo do projeto está no link: [Clique aqui](https://cefetrjbr.sharepoint.com/sites/2020_2-TI-Ciano/_layouts/15/Doc.aspx?OR=teams&action=edit&sourcedoc={88716BC2-AF52-4DA3-879C-05EFF04A33CB})
 
 
 ![Orcamento](https://i.imgur.com/xl7PEEm.png)
