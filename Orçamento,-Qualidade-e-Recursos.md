@@ -6,29 +6,10 @@ A planilha com o orçamento completo do projeto está no link: https://drive.goo
 
 # Qualidade
 Para o controle da qualidade do projeto, trabalharemos em duas frentes principais:
-### Testes
-Após as entregas principais da aplicação, serão realizados testes de três tipos: unitários, de usuário e de integração. Os testes unitários serão feitos em cada função, para garantir a integridade individual das mesmas. Os testes de usuário serão realizados considerando os fluxos de interação dos principais atores do sistema (aluno, servidor, bibliotecário) e suas histórias de usuário, e os testes de integração serão responsáveis por garantir a interação entre as funções.
-Dessa forma, garantimos a qualidade e traçamos o comportamento de cada parte do software de forma individual, dentro do seu contexto de usuário e dentro do contexto maior da aplicação.
-### Inspeções
-Nas inspeções, iremos buscar falhas em várias frentes do desenvolvimento. Será inspecionado o código fonte do software, buscando identificar pontos de melhoria na otimização do código e na adequação às práticas de Clean Code. A documentação do sistema também passará por inspeções, a fim de garantir a integridade dos documentos e a adequação aos padrões estabelecidos no começo do projeto. Também será analisada a documentação proveniente dos testes, para obter uma noção real de como as partes do software estão funcionando, e de quais precisam ser revistas pelo time de desenvolvimento. As inspeções também ocorrerão após as principais entregas do projeto, sendo o front-end e o back-end.
-## Ferramentas de Qualidade
-### Diagrama de Causa-efeito (Ishikawa, espinha de peixe)
-![Diagrama Espinha](https://i.imgur.com/0pCDBOZ.jpg)
-
-### Gráfico de Pareto
-![Gráfico de Pareto](https://i.imgur.com/FvLaW9y.jpg)
-#### Tabela
-| DEFEITO                   | FREQUÊNCIA | PORCENTAGEM | ACUMULADO |
-|---------------------------|------------|-------------|-----------|
-| Falta de treinamento      | 45         | 45%         | 45%       |
-| Divisão de Tarefas        | 20         | 20%         | 65%       |
-| Falta de tempo            | 15         | 15%         | 80%       |
-| Bugs                      | 9          | 9%          | 89%       |
-| Mudanças excessivas       | 4          | 4%          | 93%       |
-| Equipamento insuficiente  | 3          | 3%          | 96%       |
-| Indisponibilidade da Rede | 3          | 3%          | 99%       |
-| Baixas na Equipe          | 1          | 1%          | 100%      |
-| Soma                      | 100        |             |           |
+## Relatórios semanais de desempenho
+Semanalmente o time de desenvolvimento deverá fazer uma publicação de status desenvolvimento no MS Teams explicando a entrega da semana, o que foi feito e os erros encontrados. Assim, conseguiremos ter relatados os problemas encontrados no desenvolvimento da aplicação, bem como nos testes.
+## Inspeções e testes
+Nas inspeções, iremos buscar falhas nas funcionalidades. Será inspecionada a execução de cada função separadamente, buscando identificar pontos de melhoria no código. Também será inspecionado o fluxo principal, sendo gerado a partir dessas inspeções relatórios de inspeção. Esses conterão os pontos de falha e o que precisa ser melhorado. A documentação do sistema também passará por inspeções, a fim de garantir a integridade dos documentos. As inspeções ocorrerão antes das entregas do projeto.
 
 # Recursos
 
