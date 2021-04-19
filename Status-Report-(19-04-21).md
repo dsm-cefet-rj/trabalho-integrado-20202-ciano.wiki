@@ -1,0 +1,3 @@
+[Status Report](https://cefetrjbr.sharepoint.com/:x:/r/sites/2020_2-TI-Ciano/Documentos%20Compartilhados/General/GPTI/Status%20Report.xlsx?d=w4b5aa8e57e9946eb8e0757b566eb628a&csf=1&web=1&e=ph660o)
+
+[Status Report - Índices](https://cefetrjbr.sharepoint.com/:x:/r/sites/2020_2-TI-Ciano/Documentos%20Compartilhados/General/GPTI/Status%20Report%20-%20%C3%8Dndices.xlsx?d=w022d6b5a53e34af6b8ab5c7e6ff232f1&csf=1&web=1&e=8Kfw2k)
