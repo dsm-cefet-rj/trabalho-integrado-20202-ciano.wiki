@@ -1,2 +1,2 @@
 # Change Request
-![Change Request](https://imgur.com/gallery/Wuf7xXE)
+![Change Request](https://imgur.com/a/Wuf7xXE)
