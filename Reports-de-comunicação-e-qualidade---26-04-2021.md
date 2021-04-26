@@ -7,8 +7,8 @@ Falha nas entregas previstas para a semana (back-end)
 
 **Pontos não entregues:**
 
-•	Autenticação incompleta
-•	MongoDB com desenvolvimento em atraso
+* Autenticação incompleta
+* MongoDB com desenvolvimento em atraso
 
 **Bugs:** --
 
