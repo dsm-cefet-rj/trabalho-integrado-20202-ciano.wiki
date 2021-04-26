@@ -1,3 +1,3 @@
-![HPA](https://i.imgur.com/PmyW1fY.jpg)
+![HPA](https://i.imgur.com/KSZipAc.jpg)
 
-![Atividades](https://i.imgur.com/v8HzLPg.jpg)
+![Atividades](https://i.imgur.com/MeOoOZd.jpg)
