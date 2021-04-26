@@ -1,6 +1,6 @@
 ### RELATÓRIO DE INSPEÇÃO 19/04/2021
 
-**Resultado geral breve: **
+**Resultado geral breve:**
 Finalização das entregas das entidades Empréstimo, Livro e Usuário, incluindo MongoDB
 
 **Pontos não entregues:**
@@ -25,7 +25,7 @@ Implementação de controle de gerenciamento de estados e MongoDB
 * Entidade Requerimento - atraso no desenvolvimento, não entregue
 * MongoDB com falhas
 
-**Bugs: **
+**Bugs:**
 
 * Entidades sendo registradas com ID duplicado
 
@@ -35,7 +35,7 @@ Implementação de controle de gerenciamento de estados e MongoDB
 
 ### RELATÓRIO DE INSPEÇÃO 05/04/2021
 
-**Resultado geral breve: **
+**Resultado geral breve:**
 Entrega da criação de eventos e rotas
 
 **Pontos não entregues:** --
