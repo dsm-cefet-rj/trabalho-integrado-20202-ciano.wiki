@@ -4,4 +4,4 @@
 ![ME](https://i.imgur.com/FWmIZPx.png)
 
 # Riscos
-![Riscos](https://i.imgur.com/oesDClw.jpg)
+![Riscos](https://i.imgur.com/OOVKN4R.png)
