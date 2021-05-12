@@ -109,5 +109,16 @@ As vulnerabilidades das tabelas a seguir estão relacionadas a utilização de t
 # Sugestões
 Para finalizar o relatório, segue algumas sugestões finais em forma de issues.
 ## Issues de Segurança
+1. [Issue-02](https://github.com/dsm-cefet-rj/trabalho-integrado-20202-ciano/issues/2)
+2. [Issue-03](https://github.com/dsm-cefet-rj/trabalho-integrado-20202-ciano/issues/3)
+3. [Issue-04](https://github.com/dsm-cefet-rj/trabalho-integrado-20202-ciano/issues/4)
+4. [Issue-05](https://github.com/dsm-cefet-rj/trabalho-integrado-20202-ciano/issues/5)
+5. [Issue-06](https://github.com/dsm-cefet-rj/trabalho-integrado-20202-ciano/issues/6)
+6. [Issue-07](https://github.com/dsm-cefet-rj/trabalho-integrado-20202-ciano/issues/7)
 ## Issues de Performance
+1. [Issue-01](https://github.com/dsm-cefet-rj/trabalho-integrado-20202-ciano/issues/1)
 ## Issues de Arquitetura
+1. [Issue-08](https://github.com/dsm-cefet-rj/trabalho-integrado-20202-ciano/issues/8)
+2. [Issue-09](https://github.com/dsm-cefet-rj/trabalho-integrado-20202-ciano/issues/9)
+3. [Issue-10](https://github.com/dsm-cefet-rj/trabalho-integrado-20202-ciano/issues/10)
+4. [Issue-11](https://github.com/dsm-cefet-rj/trabalho-integrado-20202-ciano/issues/11)
