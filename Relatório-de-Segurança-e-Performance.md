@@ -19,6 +19,10 @@
   - [Issues de Segurança](#issues-de-segurança)
   - [Issues de Performance](#issues-de-performance)
   - [Issues de Arquitetura](#issues-de-arquitetura)
+- [Lista de verificação](#lista-de-verificação)
+  - [Captura de Requisitos](#captura-de-requisitos)
+  - [Definição de Arquitetura](#definição-de-arquitetura)
+  - [Checklist de Segurança](#checklist-de-segurança)
 # Sobre
 Essa página busca apresentar o relatório de segurança e performance.
 # Aspectos de Segurança e Performance em Geral
@@ -39,7 +43,7 @@ Perguntas discutidas:
 ## Metas de Performance
 1. Pontuação mínima de 90 no lighthouse
 2. Tempo de resposta máxima do backend de um segundo
-3. Vazão mínima do backend de mil usuários simultâneos
+3. Vazão máxima do backend de mil usuários simultâneos
 4. Suportar mil pesquisas e mil empréstimos simultâneos
 5. Não há previsão nem intenção de scale-up ou scale-out do sistema
 ## Metas de Segurança
@@ -122,3 +126,93 @@ Para finalizar o relatório, segue algumas sugestões finais em forma de issues.
 2. [Issue-09](https://github.com/dsm-cefet-rj/trabalho-integrado-20202-ciano/issues/9)
 3. [Issue-10](https://github.com/dsm-cefet-rj/trabalho-integrado-20202-ciano/issues/10)
 4. [Issue-11](https://github.com/dsm-cefet-rj/trabalho-integrado-20202-ciano/issues/11)
+# Lista de verificação
+## Captura de Requisitos
+- Você identificou metas de desempenho em um nivel alto com as partes interessadas?
+  - [Metas de Performance](#metas-de-performance)
+  - [Testes de Performance](#testes-de-performance)
+- Você considerou as metas de tempo de resposta e vazão?
+  - [Metas de Performance](#metas-de-performance)
+- Faça suas metas distinguir entre o desempenho observado e o real?
+  - As metas foram separadas em testes no lighthouse (observado) e testes futuros no jmeter (real)
+- Você avaliou as suas metas de desempenho quanto à razoabilidade?
+  - No primeiro momento, foi feita uma reunião com o grupo de PSW para estabelecer as metas, porém falta a implementação das metas em código para uma conclusão final.
+- Você definiu as expectativas das partes interessadas sobre oque é viável em sua arquitetura?
+  - A partir da reunião conseguimos traçar um bom plano para o primeiro relatório de segurança e performance. Após o início das implementações das sugestões saberemos definitivamente se todas as sugestões e expectativas são viáveis.
+- Você definiu metas de desempenho no contexto de uma carga expecífica no sistema?
+  - Sim, há duas funcionalidades essenciais (solicitação de empréstimo e pesquisa de livros). Ambas deverão suportar um máximo de 1000 chamadas simultâneas em no máximo 2 segundos.
+## Definição de Arquitetura
+- Você identificou os principais problemas de desempenho em potencial em sua arquitetura?
+  - [Issues de Performance](#issues-de-performance)
+- Você sabe qual carga de trabalho o seu sistema pode processar? Você priorizou diferentes classes de trabalho?
+  - Há apenas uma estimativa viável da carga de trabalho do sistema, mas não foram realizados testes de carga para uma resposta definitiva.
+- Você identificou e validou as suposições feitas em relação ao desempenho?
+  - [Metas de Performance](#metas-de-performance)
+  - [Issues de Performance](#issues-de-performance)
+- Você já procurou oportunidades para relaxar a consistência transacional, especialmente se você está planejando um sistema distribuído ou em grande escala?
+  - Para o backend desse sistema, será utilizado o mongodb, um [NoSQL DataBase](https://www.mongodb.com/nosql-explained). Sendo assim não foi feita a procura por tais oportunidades, até mesmo devido que não há planejamento para expansão do sistema.
+- Você revisou sua arquitetura para armadilhas comuns de desempenho?
+  - Segundo ao livro [Software Systems Architeture](https://www.amazon.com/Software-Systems-Architecture-Stakeholders-Perspectives-dp-0133987868/dp/0133987868/), Parte IV: The Perspective Catalog, Capítulo 25: The Performance and Scalability Perspective, páginas 420 à 425, foram revisadas as seguintes armadilhas:
+    - Imprecise Performance and Scalability Goals
+      - Metas aprovadas pelos stakeholders
+      - Não estou satisfeito com as metas de performance, apenas com as de segurança
+      - Metas foram comunicadas aos demais integrantes do time
+      - Critérios de aceitação foram todos baseados em metas estabelicidas com os stakeholders
+    - Unrealistic Models
+      - Não foram realizados testes suficientes
+      - Não foram realizados testes paralelos
+      - Não foram comparados os resultados do modelo com os testes
+    - Use of Simple Measures for Complex Cases
+      - Não foram questionadas as validades das análises feitas pois ainda não foram realizados testes pós implementações
+      - Não foram consideradas as diferenças do ambiente de teste e do ambiente de desenvolvimento, pois está fora do escopo inicial
+    - Inappropriate Partitioning
+      - Através de revisões detalhadas do código fonte, não foram encontradas partições inapropriadas, muito pelo contrário, o sistema deve ser mais particionado
+    - Invalid Environment and Platform Assumptions
+      - Metas e Premissas foram devidamente avaliadas e discutidas e ambas continuarão a ser avaliadas como parte da análise de performance
+      - Não foram identificadas estratégias de mitigação em caso de Premissas e Metas erradas
+    - Too Much Indirection
+      - Através de revisões detalhadas do código fonte, não foram encontradas demasiadas indireções
+      - Pelo motivo listado acima não se faz necessário uma análise comparativa entre as vantagens funcionais e desvantagens de performance
+    - Concurrency-Related Contention
+      - O elemento do sistema que deve lidar com grandes quantidades de processamento paralelo é o Banco de Dados. E, através de uma inspeção dele foi concluído que todas o processamento é feito em paralelo através do bloqueio de granuralidade múltipla
+      - Não foram feitas as implepentações
+      - Não foram feitos os testes comportamentais de elementos críticos concorrentes
+    - Careless Allocation of Resources
+      - Através de revisões do código, foi constatada que não há preocupações em relação a alocação de memória
+      - Através de revisões do código, foi constatado grande maioria dos recursos foram alocados na inicialização
+      - Através de revisões do código, foi constatado que alguns recursos podem ser usados de maneira menos custosa
+      - Foi feita uma reunião com um dos desenvolvedores de software para explicar as boas práticas
+    - Disregard for Network and In-Process Invocation Differences
+      - Não será utilizado nenhum tipo de cloud computing
+      - Não há invocações de elementos no sistema em máquinas diferentes
+## Checklist de Segurança
+- Você identificou os recursos confidenciais contidos no sistema?
+  - Através da reunião foi constatado que apenas a senha é confidencial
+- Você identificou os conjuntos de identidades (principais) que precisam de acesso aos recursos?
+  - Apenas as entidades Users precisará desse recurso
+- Você identificou as necessidades de disponibilidade do sistema?
+  - O sistema precisará ficar disponível 24/7
+- Existe uma política de segurança, incluindo controle de acesso e necessidades de integridade de informação?
+  - Existe, senhas são criptografadas com hash e rotas são privadas através do controle de acesso
+- A política de segurança é o mais simples possível?
+  - É simples de forma a ter uma segurança mínima, mas é recomendável um 2FA
+- Você trabalhou um modelo de ameaça formal para identificar os riscos de segurança?
+  - Sim, eles foram trabalhados detalhadamente na seção: [Testes de Segurança](#testes-de-segurança)
+- Você revisou seus requisitos de segurança com especialistas externos?
+  - Não, porém os modelos de segurança foram retirados da [OWASP Top Ten](https://owasp.org/www-project-top-ten/)
+- Você abordou cada ameaça identificada no modelo de ameaça de maneira nescessária?
+  - Cada abordagem foi baseada na OWASP e na reunião realizada
+- Você usou o máximo possível de tecnologia de segurança de terceiros?
+  - Foi utilizado para a segurança, express com passport e JWT. Todas são tecnologias de terceiro open-source, usadas e válidadas em diversos projetos em produção
+- Você produziu um design geral integrado para a solução de segurança?
+  - No design atual de segurança, a autenticação e senha são mantidos através de diferentes componentes do sistema através da redux store, logo ele é integrado
+- Você considerou todos os princípios de segurança padrão ao projetar a infraestrutura?
+  - Todos os princípios foram devidamente considerados tendo sempre como base a OWASP
+- A sua infraestrutura de segurança é o mais simples possível?
+  - Sim, ela atende quase todos os requisitos mínimos da OWASP
+- Você definiu como identificar e se recuperar de violações de segurança?
+  - Não, atualmente não há nenhuma política para recuperação em caso de violações de segurança
+- Você aplicou os resultados da perspectiva de segurança a todas as visualizações afetadas?
+  - Não, até o momento da criação desse relatório nenhuma implementação foi realizada
+- Os especialistas externos revisaram seu projeto de segurança?
+  - Não, apesar de usar vários elementos válidados por especialistas, nenhuma análise foi feita por um especialista externo
