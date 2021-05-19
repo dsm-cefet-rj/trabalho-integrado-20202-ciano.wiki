@@ -1,1 +1,1 @@
-Pesquisa e documento feito por Filipe Shanom, Ian Mcintosh, Raphael do Val e Carla Lutz
+Pesquisa e documento feito por Filipe Shanom, Ian Mcintosh, Raphael do Val e Carla Lutz e Cássio
